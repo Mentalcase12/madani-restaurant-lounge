@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Madani Restaurant & Lounge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#">Madani<span class="dot">.</span></a>
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#menu">The Menu</a>
+          <a href="#experience">The Experience</a>
+          <a href="#events">Events</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="cta-desktop" href="#reservations">Book a Table</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-bg" role="img" aria-label="Luxury lounge interior" style="background-image: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="hero-overlay">
+          <div class="wrap hero-content fade-in">
+            <h1>Madani Restaurant & Lounge</h1>
+            <p class="sub">An intimate nightlife destination — refined cuisine, curated cocktails, and an unforgettable atmosphere.</p>
+            <a class="btn btn-primary" href="#reservations">Book a Table</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu-preview wrap">
+        <h2 class="section-title fade-in">The Menu</h2>
+        <div class="menu-grid">
+          <div class="menu-card fade-in">
+            <h3>Signature Cocktails</h3>
+            <ul>
+              <li><strong>Midnight Velvet</strong> — Blackberry, cognac, activated charcoal</li>
+              <li><strong>Golden Hour</strong> — Champagne, yuzu, gold dust</li>
+              <li><strong>Smokey Ember</strong> — Mezcal, smoked orange, bitters</li>
+            </ul>
+          </div>
+          <div class="menu-card fade-in">
+            <h3>Gourmet Platters</h3>
+            <ul>
+              <li><strong>Charred Lamb Platter</strong> — Herb jus, microgreens</li>
+              <li><strong>Seafood Tower</strong> — Oysters, prawns, lemon aioli</li>
+              <li><strong>Vegetarian Elegance</strong> — Roasted seasonal vegetables</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section wrap">
+        <h2 class="section-title fade-in">The Vibe</h2>
+        <div class="gallery masonry">
+          <div class="g-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60" alt="Lounge seating"/></div>
+          <div class="g-item"><img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=800&q=60" alt="Bar"/></div>
+          <div class="g-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="Outdoor deck"/></div>
+          <div class="g-item"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Cocktail closeup"/></div>
+          <div class="g-item"><img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=800&q=60" alt="DJ / event"/></div>
+        </div>
+      </section>
+
+      <section id="reservations" class="section wrap reservations">
+        <h2 class="section-title fade-in">Make a Reservation</h2>
+        <form class="reservation-form fade-in" action="#" onsubmit="return handleReservation(event)">
+          <div class="form-row">
+            <label for="res-date">Date</label>
+            <input id="res-date" name="date" type="date" required />
+          </div>
+          <div class="form-row">
+            <label for="res-time">Time</label>
+            <input id="res-time" name="time" type="time" required />
+          </div>
+          <div class="form-row">
+            <label for="res-guests">Guests</label>
+            <input id="res-guests" name="guests" type="number" min="1" max="20" value="2" required />
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Request Reservation</button>
+            <p class="note">We prioritize group privacy—please contact us for VIP tables.</p>
+          </div>
+        </form>
+      </section>
+
+      <section id="events" class="section wrap">
+        <h2 class="section-title fade-in">Events</h2>
+        <p class="fade-in">Curated nights, live music, and private bookings. Reach out for exclusive event curation.</p>
+      </section>
+
+      <section id="contact" class="section wrap contact">
+        <h2 class="section-title fade-in">Contact & Hours</h2>
+        <div class="contact-grid">
+          <div>
+            <p><strong>Address:</strong> Pretoria</p>
+            <p><strong>Hours:</strong> Tue–Sun 17:00–02:00</p>
+          </div>
+          <div>
+            <p><strong>Follow us:</strong></p>
+            <div class="socials">
+              <a href="#" aria-label="Instagram" class="social-icon"> 
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="brand-footer">Madani Restaurant & Lounge</p>
+          <p>Pretoria — Fine dining & nightlife</p>
+        </div>
+        <div>
+          <p>Tue–Sun 17:00–02:00</p>
+        </div>
+        <div>
+          <p>Instagram: <a href="#">@madanilounge</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
